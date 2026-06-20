@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--Import Google Icon Font-->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!--Import materialize.css-->
+  <link type="text/css" rel="stylesheet" href="css/materialize.min.css" media="screen,projection"/>
+  <link rel="stylesheet" href="css/style.css">
+  <!--Let browser know website is optimized for mobile-->
+  <meta name="users" content="width=device-width, initial-scale=1.0"/>
+</head>
+
+<body>
+
+  <div class="layout-wrapper">
+
+    <!------------sidebar-------------------------------------------------------------------------------------------------------------->
+    <aside id="sidebar" class="sidebar">
+
+      <div class="sidebar-top">
+        <a href="#" class="sidebar-logo">
+          <i class="material-icons">dashboard</i>
+          <span class="sidebar-text">Dashboard</span>
+        </a>
+
+        <button id="toggleSidebar" class="sidebar-toggle" type="button">
+          <i class="material-icons">chevron_left</i>
+        </button>
+      </div>
+
+      <ul class="sidebar-menu">
+       
+        <li><div class="divider"></div></li>
+
+        <li>
+          <div class="sidebar-section-title sidebar-text">SYSTEM</div>
+          <ul>
+            <li><a href="#"><i class="material-icons">perm_identity</i><span class="sidebar-text">Users</span></a></li>
+            <li><a href="#"><i class="material-icons">notifications_none</i><span class="sidebar-text">Notifications</span></a></li>
+            <li><a href="#"><i class="material-icons">settings</i><span class="sidebar-text">Settings</span></a></li>
+            <li><a href="#"><i class="material-icons">help_outline</i><span class="sidebar-text">Help & Support</span></a></li>
+          </ul>
+        </li>
+      </ul>
+       <div class="sidebar-footer">
+        <i class="material-icons">account_circle</i>
+        <div class="sidebar-text">
+          <strong>Maed</strong>
+          <small>admin</small>
+        </div>
+      </div>
+    </aside>
+
+    <!------------main-content-------------------------------------------------------------------------------------------------------------->
+    <div class="main-content">
+
+      <!------------nav-------------------------------------------------------------------------------------------------------------->
+      <nav class="white top-nav">
+        <div class="nav-wrapper">
+
+          <a href="#" class="sidenav-trigger black-text">
+            <i class="material-icons">menu</i>
+          </a>
+
+          <div class="search-box hide-on-med-and-down">
+            <i class="material-icons search-icon black-text">search</i>
+            <input type="text" placeholder="Search anything...">
+            <span class="shortcut">⌘K</span>
+          </div>
+
+          <ul id="nav-mobile" class="right ">
+            <li><a class="waves-effect hide-on-med-and-down waves-light btn right-align">+New Order</a></li>
+            <li><a href="#"><i class="material-icons right-align black-text">brightness_2</i></a></li>
+            <li><a href="#"><i class="material-icons right-align black-text">palette</i></a></li>
+            <li><a href="#"><i class="material-icons right-align black-text">notifications_none</i></a></li>
+            <li><a href="#"><i class="material-icons right-align black-text">account_circle</i></a></li>
+          </ul>
+
+        </div>
+      </nav>
+
+      <!------------page content-------------------------------------------------------------------------------------------------------------->
+      <div class="page-content">
+        <div class="mb-6">
+        <div class="flex flex-row justify-between items-center w-full">
+    
+    <div class="space-y-1">
+        <p><a href="#">Dashboard > </a><span> Users </span></p>
+        <h1>Users</h1>
+        <p> Manage team members, roles, and permissions.</p>
+    </div>
+
+    <div>
+        <a class="waves-effect waves-light btn">Add User</a>
+    </div>
+
+      </div>
+       <ul class="tabs tabs-fixed-width black-text">
+         <li class="tab"><a class="active black-text" href="#all">All</a></li>
+         <li class="tab black-text"><a href="#active" class="black-text">Active</a></li>
+         <li class="tab"><a href="#inactive" class="black-text">Inactive</a></li>
+         <li class="tab"><a href="#suspended" class="black-text">Suspended</a></li>
+       </ul>
+       </div>      
+   
+    <div class="search-box2">
+            <i class="material-icons search-icon black-text">search</i>
+            <input type="text" placeholder="Search users...">
+          </div>
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+      </div>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="js/materialize.min.js"></script>
+  <script src="js/myjs.js"></script>
+
+</body>
+</html>
