@@ -132,6 +132,7 @@ body {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+
 }
 
 .top-nav {
@@ -215,8 +216,7 @@ body {
   border-radius: 10px;
   width: 320px;
   height: 35px;
-  margin-bottom: 5px ;
-  margin-top: 20px ;
+  margin: 15px;
  }
 
  .search-box2 input {
@@ -249,4 +249,25 @@ body {
   border-radius: 10px;
   padding: 0px 15px;
   overflow: hidden;
+  margin: 15px;
+}
+
+.breadcrumb:before{
+  color:#000000
+}
+
+.end{
+display: flex;
+ flex-direction: row;
+ justify-content: space-between;
+ margin: 15px;
+ align-items: center;
+}
+
+.description{
+  display: flex;
+  flex-direction: row;
+  align-items:center;
+  justify-content: space-between;
+  margin: 0 auto;
 }
