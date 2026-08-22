@@ -97,21 +97,21 @@
         <h3>Users</h3>
         <p> Manage team members, roles, and permissions.</p>
         </div>
-        <a class="waves-effect waves-light btn">Add User</a>
+        <a href="addUser.html" id="addUser" class="waves-effect waves-light btn">Add User</a>
     </div>
 
       </div>
        <ul class="tabs tabs-fixed-width black-text">
-         <li class="tab"><a class="active black-text" href="#all">All</a></li>
-         <li class="tab black-text"><a href="#active" class="black-text">Active</a></li>
-         <li class="tab"><a href="#inactive" class="black-text">Inactive</a></li>
-         <li class="tab"><a href="#suspended" class="black-text">Suspended</a></li>
+         <li class="tab"><a class="filter-btn active black-text" href="#all" data-status="All">All</a></li>
+         <li class="tab black-text"><a href="#active" class="filter-btn black-text" data-status="Active" >Active</a></li>
+         <li class="tab"><a href="#inactive" class="filter-btn black-text" data-status="Inactive">Inactive</a></li>
+         <li class="tab"><a href="#suspended" class="filter-btn black-text" data-status="Suspended">Suspended</a></li>
        </ul>
        </div>      
    
     <div class="search-box2">
             <i class="material-icons search-icon black-text">search</i>
-            <input type="text" placeholder="Search users...">
+            <input id="userSearch" type="text" placeholder="Search users...">
           </div>
           
    <!---------------------table------------------------------------------------------------------------------------>
@@ -128,6 +128,7 @@
             <th></th>
           </tr>
         </thead>
+        <tbody>
              <!-- 1 -->
           <tr>
             <td>
@@ -140,7 +141,7 @@
             <td><p>Engineering</p></td>
             <td><a class="waves-effect waves-light btn">Active</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
           </tr>
              <!-- 2 -->
                 <tr>
@@ -154,7 +155,7 @@
             <td><p>Engineering</p></td>
             <td><a class="waves-effect waves-light btn">Active</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 3 -->
                 <tr>
@@ -166,9 +167,9 @@
             </td>
             <td><a class="waves-effect waves-light btn">admin</a></td>
             <td><p>Engineering</p></td>
-            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 4 -->
                 <tr>
@@ -180,9 +181,9 @@
             </td>
             <td><a class="waves-effect waves-light btn">admin</a></td>
             <td><p>Engineering</p></td>
-            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><a class="waves-effect waves-light btn">Suspended</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 5 -->
                 <tr>
@@ -196,7 +197,7 @@
             <td><p>Engineering</p></td>
             <td><a class="waves-effect waves-light btn">Active</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 6 -->
                 <tr>
@@ -208,9 +209,9 @@
             </td>
             <td><a class="waves-effect waves-light btn">admin</a></td>
             <td><p>Engineering</p></td>
-            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 7 -->
                 <tr>
@@ -224,7 +225,7 @@
             <td><p>Engineering</p></td>
             <td><a class="waves-effect waves-light btn">Active</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 8 -->
                 <tr>
@@ -236,9 +237,9 @@
             </td>
             <td><a class="waves-effect waves-light btn">admin</a></td>
             <td><p>Engineering</p></td>
-            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><a class="waves-effect waves-light btn">Suspended</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 9 -->
                 <tr>
@@ -250,11 +251,39 @@
             </td>
             <td><a class="waves-effect waves-light btn">admin</a></td>
             <td><p>Engineering</p></td>
-            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
              <!-- 10 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>hiiii Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+            <!-- 11 -->
+          <tr>
+            <td>
+              <div class="names">
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>kkkkkk Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+          </tr>
+             <!-- 12 -->
                 <tr>
             <td>
               <div>
@@ -266,8 +295,196 @@
             <td><p>Engineering</p></td>
             <td><a class="waves-effect waves-light btn">Active</a></td>
             <td><p>2 hours ago</p></td>
-            <td><i class="material-icons">create</i><i class="material-icons">delete</i></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
            </tr>
+             <!-- 13 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 14 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Suspended</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 15 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 16 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 17 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 18 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Suspended</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 19 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 20 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>o9oooo Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+            <!-- 21 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Atttttttttt Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 22 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 23 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Suspended</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 24 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>Aigars Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Inactive</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+             <!-- 25 -->
+                <tr>
+            <td>
+              <div>
+              <div><i class="material-icons">account_circle</i></div> 
+              <div><p>ddddd Silkalns</p><p>aigars@company.com</p></div>
+              </div>
+            </td>
+            
+            <td><a class="waves-effect waves-light btn">admin</a></td>
+            <td><p>Engineering</p></td>
+            <td><a class="waves-effect waves-light btn">Active</a></td>
+            <td><p>2 hours ago</p></td>
+            <td><i class="material-icons edit-btn">create</i><i class="material-icons delete-btn">delete</i></td>
+           </tr>
+
+           </tbody>
+
+
 
 
 
@@ -277,7 +494,7 @@
    
      <!-----------------end of page----------------------------------------------------------------------------------------->
       <div class="end">
-         <span> showing 1-10 of 25 results </span>
+         <span id="resultsInfo"> showing 1-10 of 25 results </span>
          <div>
          <span>rows</span>
 
@@ -290,11 +507,11 @@
    </div>
 
     <div>
-      <a class="waves-effect waves-light btn">pervious</a>
-      <a class="waves-effect waves-light btn">1</a>
-      <a class="waves-effect waves-light btn">2</a>
-      <a class="waves-effect waves-light btn">3</a>
-      <a class="waves-effect waves-light btn">next</a>
+      <a class="pagination-prev waves-effect waves-light btn">pervious</a>
+      <a class="pagination-btn waves-effect waves-light btn">1</a>
+      <a class="pagination-btn waves-effect waves-light btn">2</a>
+      <a class="pagination-btn waves-effect waves-light btn">3</a>
+      <a class="pagination-next waves-effect waves-light btn">next</a>
     </div>
 
 
